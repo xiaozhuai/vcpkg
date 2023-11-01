@@ -50,6 +50,7 @@ vcpkg_from_github(
     PATCHES
         001-fix-builder-error.patch
         004-packed-attribute-layout.patch # https://github.com/google/angle/commit/bbf320aa343f7cb9b3dff790828b258710b3c20f
+        999-fix-webswapcgllayer-both-implemented.patch
 )
 
 # Generate angle_commit.h
@@ -152,7 +153,6 @@ checkout_in_path(
 
 vcpkg_cmake_configure(
     SOURCE_PATH "${SOURCE_PATH}"
-    OPTIONS_DEBUG -DDISABLE_INSTALL_HEADERS=1
     OPTIONS
         "-D${ANGLE_CPU_BITNESS}=1"
         "-DPORT=${ANGLE_BUILDSYSTEM_PORT}"
