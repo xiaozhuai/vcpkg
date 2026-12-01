@@ -17,6 +17,7 @@ vcpkg_from_github(
         0049-fix-twolame-pkgconfig.patch
         0050-fix-test-ld-absolute-lib-paths.patch
         0051-fix-msvc-undef-flags.patch
+        9000-mjpeg-nv12.patch
 )
 
 if(SOURCE_PATH MATCHES " ")
