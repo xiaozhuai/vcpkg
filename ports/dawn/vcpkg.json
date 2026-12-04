@@ -61,7 +61,7 @@
       "description": "Direct3D 12 backend support",
       "supports": "windows",
       "dependencies": [
-        "directx-dxc"
+        "directx-dxc-source"
       ]
     },
     "gl": {
